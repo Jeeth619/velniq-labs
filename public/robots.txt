@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+# Disallow query-only clutter if any appear later
+Disallow: /api/
+
+Sitemap: https://velniqlabs.com/sitemap.xml
