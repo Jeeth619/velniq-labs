@@ -22,7 +22,7 @@ export const PortfolioPage: React.FC = () => {
           Our Success Stories
         </span>
         <h1 className="text-3xl sm:text-5xl font-extrabold text-slate-900 dark:text-white font-sans tracking-tight">
-          Client Portfolio & Website Case Studies
+          Website Design Portfolio India — Case Studies
         </h1>
         <p className="text-slate-600 dark:text-slate-400 text-sm max-w-xl mx-auto">
           Discover how we helped businesses scale traffic, increase conversion rates, and build dominant online brands.
@@ -53,11 +53,13 @@ export const PortfolioPage: React.FC = () => {
             key={proj.id}
             className="glass-card rounded-3xl overflow-hidden flex flex-col group hover:shadow-xl hover:-translate-y-0.5 transition-transform duration-200 border border-slate-200/60 dark:border-slate-800 h-full"
           >
-            <div className="relative h-60 overflow-hidden bg-slate-800">
+            <div className="relative aspect-[16/10] overflow-hidden bg-slate-200 dark:bg-slate-800">
               <LazyImage
                 src={proj.image}
-                alt={proj.title}
+                alt={`${proj.title} — ${proj.industry} website design case study`}
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                width={800}
+                height={500}
               />
               <span className="absolute top-3 left-3 px-3 py-1 bg-slate-950/90 text-white text-[10px] font-extrabold uppercase rounded-full">
                 {proj.industry}

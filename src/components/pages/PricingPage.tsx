@@ -1,15 +1,21 @@
 import React, { useState } from 'react';
-import { Check, X, MessageSquare, Zap } from 'lucide-react';
+import { Check, X, MessageSquare, Zap, Handshake, ArrowRight } from 'lucide-react';
 import { pricingPackages, featureComparison } from '../../data/pricingData';
 import { getWhatsAppUrl } from '../../lib/whatsapp';
 import { formatINR, getOriginalPrice, SITE_DISCOUNT_PERCENT } from '../../lib/currency';
 import { SalesQuoteBanner } from '../ui/SalesQuoteBanner';
+import {
+  FOUNDERS_WHATSAPP_PARTNER,
+  getFoundersWhatsAppUrl,
+  partnershipIncludes,
+} from '../../data/foundersProgramData';
 
 interface PricingPageProps {
   onOpenQuoteWizard?: () => void;
+  setActiveTab?: (tab: string) => void;
 }
 
-export const PricingPage: React.FC<PricingPageProps> = ({ onOpenQuoteWizard }) => {
+export const PricingPage: React.FC<PricingPageProps> = ({ onOpenQuoteWizard, setActiveTab }) => {
   const [isAnnual, setIsAnnual] = useState(true);
 
   return (
@@ -21,10 +27,10 @@ export const PricingPage: React.FC<PricingPageProps> = ({ onOpenQuoteWizard }) =
           Transparent Pricing
         </span>
         <h1 className="text-3xl sm:text-5xl font-extrabold text-slate-900 dark:text-white font-sans tracking-tight">
-          Website Design Pricing in India
+          Website Design Cost in India — Affordable Packages
         </h1>
         <p className="text-slate-600 dark:text-slate-400 text-sm max-w-xl mx-auto">
-          Prices raised slightly with a limited {SITE_DISCOUNT_PERCENT}% launch discount. Need custom features? Contact our sales team for a final quotation.
+          Affordable website packages in INR — clear pricing, no surprises. Limited {SITE_DISCOUNT_PERCENT}% launch discount applied. Need custom features? Ask sales for a final quote.
         </p>
         <span className="inline-flex px-3 py-1.5 rounded-full bg-amber-400 text-navy-950 text-[11px] font-black uppercase tracking-wider">
           {SITE_DISCOUNT_PERCENT}% OFF · Limited offer
@@ -143,6 +149,59 @@ export const PricingPage: React.FC<PricingPageProps> = ({ onOpenQuoteWizard }) =
             </div>
           );
         })}
+      </div>
+
+      {/* Startup Partnership Card */}
+      <div className="relative overflow-hidden rounded-3xl border-2 border-brand-500/40 bg-gradient-to-br from-navy-950 via-navy-900 to-brand-900 p-8 sm:p-10 text-white">
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_90%_10%,rgba(0,180,216,0.2),transparent_45%)] pointer-events-none" />
+        <div className="relative grid lg:grid-cols-12 gap-8 items-center">
+          <div className="lg:col-span-7 space-y-4">
+            <div className="flex flex-wrap items-center gap-2">
+              <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-brand-500/20 text-brand-300 border border-brand-400/30 text-[10px] font-black uppercase tracking-wider">
+                <Handshake className="w-3.5 h-3.5" />
+                Founders Program
+              </span>
+              <span className="px-2.5 py-1 rounded-full bg-amber-400 text-navy-950 text-[10px] font-black uppercase tracking-wider">
+                By evaluation
+              </span>
+            </div>
+            <h3 className="text-2xl sm:text-3xl font-extrabold font-display">Startup Partnership</h3>
+            <p className="text-brand-300 font-bold text-lg">Custom fees + Partnership Model</p>
+            <p className="text-sm text-slate-300 max-w-xl leading-relaxed">
+              Dedicated technical team, product development, and flexible commercial structure —
+              available only for selected startups after evaluation.
+            </p>
+            <ul className="grid sm:grid-cols-2 gap-2 pt-1">
+              {partnershipIncludes.map((item) => (
+                <li key={item} className="flex items-start gap-2 text-xs text-slate-200">
+                  <Check className="w-3.5 h-3.5 text-emerald-400 shrink-0 mt-0.5" />
+                  {item}
+                </li>
+              ))}
+            </ul>
+          </div>
+          <div className="lg:col-span-5 flex flex-col gap-3">
+            <a
+              href={getFoundersWhatsAppUrl(FOUNDERS_WHATSAPP_PARTNER)}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="w-full py-3.5 px-6 rounded-full font-bold text-sm flex items-center justify-center gap-2 bg-emerald-500 hover:bg-emerald-400 text-white shadow-lg shadow-emerald-500/20 transition-transform hover:scale-[1.02]"
+            >
+              <MessageSquare className="w-4 h-4" />
+              Connect with our Founder
+            </a>
+            {setActiveTab && (
+              <button
+                type="button"
+                onClick={() => setActiveTab('founders')}
+                className="w-full py-3.5 px-6 rounded-full font-bold text-sm flex items-center justify-center gap-2 border-2 border-white/25 bg-white/5 hover:bg-white/10 transition-all"
+              >
+                View Founders Program
+                <ArrowRight className="w-4 h-4" />
+              </button>
+            )}
+          </div>
+        </div>
       </div>
 
       {onOpenQuoteWizard && (

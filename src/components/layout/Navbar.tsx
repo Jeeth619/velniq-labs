@@ -11,15 +11,16 @@ import {
   Briefcase,
   FolderKanban,
   IndianRupee,
+  Handshake,
   Users,
   Mail,
+  BriefcaseBusiness,
   Sparkles,
   Zap,
 } from 'lucide-react';
 import { AnimatePresence, motion } from 'framer-motion';
 import { useTheme } from '../../context/ThemeContext';
 import { getWhatsAppUrl, WHATSAPP_DISPLAY } from '../../lib/whatsapp';
-import { prefetchPage } from '../../lib/prefetchPage';
 import { BrandLogo } from '../ui/BrandLogo';
 
 interface NavbarProps {
@@ -34,6 +35,8 @@ const navLinks = [
   { id: 'services', label: 'Services', hint: 'What we build', Icon: Briefcase },
   { id: 'portfolio', label: 'Portfolio', hint: 'Recent work', Icon: FolderKanban },
   { id: 'pricing', label: 'Pricing', hint: 'Transparent INR plans', Icon: IndianRupee },
+  { id: 'founders', label: 'Founders', hint: 'Startup partnership', Icon: Handshake, badge: 'NEW' },
+  { id: 'careers', label: 'Careers', hint: 'Join our sales team', Icon: BriefcaseBusiness },
   { id: 'about', label: 'About', hint: 'Meet Velniq Labs', Icon: Users },
   { id: 'contact', label: 'Contact', hint: 'Talk to us', Icon: Mail },
 ];
@@ -64,6 +67,7 @@ export const Navbar: React.FC<NavbarProps> = ({ activeTab, setActiveTab, onOpenQ
   const handleNavClick = (id: string) => {
     setActiveTab(id);
     setMobileMenuOpen(false);
+    window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
   return (
@@ -81,16 +85,14 @@ export const Navbar: React.FC<NavbarProps> = ({ activeTab, setActiveTab, onOpenQ
             <BrandLogo />
           </button>
 
-          <nav className="hidden lg:flex items-center gap-1 bg-slate-200/50 dark:bg-slate-900/60 p-1.5 rounded-full border border-slate-300/40 dark:border-slate-800/80 backdrop-blur-md">
+          <nav className="hidden xl:flex items-center gap-0.5 bg-slate-200/50 dark:bg-slate-900/60 p-1.5 rounded-full border border-slate-300/40 dark:border-slate-800/80 backdrop-blur-md">
             {navLinks.map((link) => {
               const isActive = activeTab === link.id;
               return (
                 <button
                   key={link.id}
                   onClick={() => handleNavClick(link.id)}
-                  onMouseEnter={() => prefetchPage(link.id)}
-                  onFocus={() => prefetchPage(link.id)}
-                  className={`px-4 py-2 text-sm font-medium rounded-full transition-colors duration-150 ${
+                  className={`px-2.5 py-1.5 text-xs font-medium rounded-full transition-all duration-200 ${
                     isActive
                       ? 'bg-gradient-to-r from-navy-900 to-brand-600 text-white shadow-md'
                       : 'text-slate-700 dark:text-slate-300 hover:text-brand-600 dark:hover:text-brand-400 hover:bg-slate-200/70 dark:hover:bg-slate-800/50'
@@ -98,7 +100,7 @@ export const Navbar: React.FC<NavbarProps> = ({ activeTab, setActiveTab, onOpenQ
                 >
                   {link.label}
                   {link.badge && (
-                    <span className="ml-1.5 px-1.5 py-0.5 text-[10px] font-bold bg-amber-400 text-slate-900 rounded-full">
+                    <span className="ml-1 px-1.5 py-0.5 text-[9px] font-bold bg-amber-400 text-slate-900 rounded-full">
                       {link.badge}
                     </span>
                   )}
@@ -135,7 +137,7 @@ export const Navbar: React.FC<NavbarProps> = ({ activeTab, setActiveTab, onOpenQ
             </button>
           </div>
 
-          <div className="flex lg:hidden items-center gap-2">
+          <div className="flex xl:hidden items-center gap-2">
             <button
               onClick={toggleTheme}
               className="p-2.5 rounded-full text-slate-700 dark:text-slate-300 hover:bg-slate-200/60 dark:hover:bg-slate-800 transition-colors focus:outline-none"
@@ -163,7 +165,7 @@ export const Navbar: React.FC<NavbarProps> = ({ activeTab, setActiveTab, onOpenQ
       <AnimatePresence>
         {mobileMenuOpen && (
           <motion.div
-            className="lg:hidden fixed inset-0 z-[100] flex flex-col overflow-hidden"
+            className="xl:hidden fixed inset-0 z-[100] flex flex-col overflow-hidden"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
@@ -249,7 +251,6 @@ export const Navbar: React.FC<NavbarProps> = ({ activeTab, setActiveTab, onOpenQ
                     <button
                       key={link.id}
                       onClick={() => handleNavClick(link.id)}
-                      onFocus={() => prefetchPage(link.id)}
                       className={`relative w-full flex items-center gap-3.5 px-3 py-3 rounded-[1.05rem] text-left transition-colors ${
                         isActive
                           ? 'bg-gradient-to-r from-cyan-500 via-sky-500 to-teal-500 text-white shadow-lg shadow-cyan-500/30 ring-1 ring-white/25'

@@ -2,7 +2,7 @@ import React, { useEffect, useState } from 'react';
 import {
   ArrowRight, Star, Code, Zap, MessageSquare,
   ChevronDown, ChevronUp, HelpCircle,
-  Shield, Gauge, Headphones, Award, Palette, Search
+  Shield, Gauge, Headphones, Award, Palette, Search, Handshake
 } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { catalogData } from '../../data/catalogData';
@@ -12,6 +12,10 @@ import { AnimatedCounter } from '../ui/AnimatedCounter';
 import { ScrollReveal } from '../ui/ScrollReveal';
 import { LazyImage } from '../ui/LazyImage';
 import { getWhatsAppUrl, WHATSAPP_DISPLAY } from '../../lib/whatsapp';
+import {
+  FOUNDERS_WHATSAPP_PARTNER,
+  getFoundersWhatsAppUrl,
+} from '../../data/foundersProgramData';
 import { SITE_DISCOUNT_PERCENT } from '../../lib/currency';
 import { PriceTag } from '../ui/PriceTag';
 import { SalesQuoteBanner } from '../ui/SalesQuoteBanner';
@@ -115,13 +119,20 @@ export const Home: React.FC<HomeProps> = ({ setActiveTab, onOpenPreview, onOpenQ
                 <span className="px-2.5 py-1 rounded-full bg-amber-400 text-navy-950 text-[10px] font-black uppercase tracking-wider">
                   {SITE_DISCOUNT_PERCENT}% OFF launch offer
                 </span>
+                <button
+                  type="button"
+                  onClick={() => setActiveTab('founders')}
+                  className="px-2.5 py-1 rounded-full border border-brand-400/50 bg-brand-500/15 text-brand-200 text-[10px] font-bold uppercase tracking-wider hover:bg-brand-500/25 transition-colors"
+                >
+                  Founders Program
+                </button>
                 <span className="px-2.5 py-1 rounded-full border border-amber-400/50 bg-amber-400/10 text-amber-200 text-[10px] font-bold uppercase tracking-wider">
                   Digital Marketing · Launching Soon
                 </span>
               </div>
 
               <h1 className="text-3xl sm:text-5xl lg:text-[3.25rem] xl:text-6xl font-extrabold font-display text-white tracking-tight leading-[1.08]">
-                Professional Website Design That Converts
+                Where Great Design Meets Business Growth
               </h1>
 
               <p className="text-sm sm:text-base text-slate-300 max-w-md leading-relaxed">
@@ -178,7 +189,7 @@ export const Home: React.FC<HomeProps> = ({ setActiveTab, onOpenPreview, onOpenQ
                     <div className="relative aspect-[16/10]">
                       <LazyImage
                         src={item.previewUrl}
-                        alt={item.name}
+                        alt={`${item.name} — ${item.category} website design preview`}
                         className="w-full h-full object-cover"
                       />
                       <div className="absolute inset-0 bg-gradient-to-t from-navy-950/90 via-transparent to-transparent" />
@@ -265,6 +276,52 @@ export const Home: React.FC<HomeProps> = ({ setActiveTab, onOpenPreview, onOpenQ
         </div>
       </section>
 
+      {/* ─── FOUNDERS PROGRAM TEASER ─── */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20">
+        <ScrollReveal>
+          <div className="relative overflow-hidden rounded-[2rem] bg-navy-950 text-white px-6 py-10 sm:px-12 sm:py-14">
+            <div className="absolute inset-0 bg-[radial-gradient(circle_at_80%_20%,rgba(0,180,216,0.22),transparent_50%)] pointer-events-none" />
+            <div className="relative grid lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+              <div className="lg:col-span-8 space-y-4">
+                <div className="flex flex-wrap items-center gap-2">
+                  <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-brand-500/20 text-brand-300 border border-brand-400/30 text-[10px] font-black uppercase tracking-wider">
+                    <Handshake className="w-3.5 h-3.5" />
+                    Velniq Labs Founders Program
+                  </span>
+                </div>
+                <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold font-display leading-tight">
+                  A tech team founders can trust
+                </h2>
+                <p className="text-sm sm:text-base text-slate-300 max-w-2xl leading-relaxed">
+                  We partner with high-potential founders as your technology teammates —
+                  end-to-end development with flexible models that can include project fees,
+                  equity, or revenue sharing when it&apos;s a good fit.
+                </p>
+              </div>
+              <div className="lg:col-span-4 flex flex-col sm:flex-row lg:flex-col gap-3">
+                <button
+                  type="button"
+                  onClick={() => setActiveTab('founders')}
+                  className="btn-primary justify-center"
+                >
+                  Explore Partnership
+                  <ArrowRight className="w-4 h-4" />
+                </button>
+                <a
+                  href={getFoundersWhatsAppUrl(FOUNDERS_WHATSAPP_PARTNER)}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full text-sm font-bold text-white border-2 border-white/20 bg-white/5 hover:bg-white/10 transition-all"
+                >
+                  <MessageSquare className="w-4 h-4 text-emerald-400" />
+                  Connect with our Founder
+                </a>
+              </div>
+            </div>
+          </div>
+        </ScrollReveal>
+      </section>
+
       {/* ─── FEATURED DESIGNS ─── */}
       <section className="bg-navy-950 text-white py-14 sm:py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8 sm:space-y-10">
@@ -290,7 +347,7 @@ export const Home: React.FC<HomeProps> = ({ setActiveTab, onOpenPreview, onOpenQ
                   <div className="relative aspect-[4/3] overflow-hidden bg-navy-800">
                     <LazyImage
                       src={item.previewUrl}
-                      alt={item.name}
+                      alt={`${item.name} — ${item.category} website design preview`}
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-navy-950/90 via-navy-950/20 to-transparent" />

@@ -1,6 +1,6 @@
 import { useEffect } from 'react';
 import type { PageId } from '../../lib/seo';
-import { PAGE_SEO, absoluteUrl } from '../../lib/seo';
+import { PAGE_SEO, absoluteUrl, breadcrumbItems } from '../../lib/seo';
 import {
   SITE_NAME,
   SITE_URL,
@@ -11,8 +11,11 @@ import {
   CONTACT_PHONE_DISPLAY,
   BUSINESS_AREA,
   GA_MEASUREMENT_ID,
+  META_PIXEL_ID,
 } from '../../lib/site';
 import { WHATSAPP_NUMBER } from '../../lib/whatsapp';
+import { pricingPackages } from '../../data/pricingData';
+import { captureUtmFromUrl } from '../../lib/analytics';
 
 function upsertMeta(attr: 'name' | 'property', key: string, content: string) {
   let el = document.head.querySelector<HTMLMetaElement>(`meta[${attr}="${key}"]`);
@@ -60,9 +63,31 @@ function ensureGa(measurementId: string) {
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
-    gtag('config', '${measurementId}', { anonymize_ip: true });
+    gtag('config', '${measurementId}', { anonymize_ip: true, send_page_view: false });
   `;
   document.head.appendChild(inline);
+}
+
+function ensureMetaPixel(pixelId: string) {
+  if (!pixelId || document.getElementById('meta-pixel-src')) return;
+
+  const inline = document.createElement('script');
+  inline.id = 'meta-pixel-src';
+  inline.textContent = `
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+    n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '${pixelId}');
+    fbq('track', 'PageView');
+  `;
+  document.head.appendChild(inline);
+
+  const noscript = document.createElement('noscript');
+  noscript.id = 'meta-pixel-noscript';
+  noscript.innerHTML = `<img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=${pixelId}&ev=PageView&noscript=1" alt="" />`;
+  document.body.appendChild(noscript);
 }
 
 interface SeoHeadProps {
@@ -71,6 +96,8 @@ interface SeoHeadProps {
 
 export function SeoHead({ pageId }: SeoHeadProps) {
   useEffect(() => {
+    captureUtmFromUrl();
+
     const seo = PAGE_SEO[(pageId as PageId)] ?? PAGE_SEO.home;
     const url = absoluteUrl(seo.path);
     const ogTitle = seo.ogTitle ?? seo.title;
@@ -81,7 +108,13 @@ export function SeoHead({ pageId }: SeoHeadProps) {
 
     upsertMeta('name', 'description', seo.description);
     upsertMeta('name', 'keywords', seo.keywords);
-    upsertMeta('name', 'robots', 'index, follow, max-image-preview:large, max-snippet:-1');
+    upsertMeta(
+      'name',
+      'robots',
+      seo.noindex
+        ? 'noindex, nofollow'
+        : 'index, follow, max-image-preview:large, max-snippet:-1'
+    );
     upsertMeta('name', 'author', SITE_NAME);
     upsertMeta('name', 'geo.region', 'IN');
     upsertMeta('name', 'geo.placename', BUSINESS_AREA);
@@ -103,14 +136,14 @@ export function SeoHead({ pageId }: SeoHeadProps) {
 
     upsertJsonLd('schema-organization', {
       '@context': 'https://schema.org',
-      '@type': ['Organization', 'ProfessionalService'],
+      '@type': ['Organization', 'ProfessionalService', 'LocalBusiness'],
       '@id': `${SITE_URL}/#organization`,
       name: SITE_NAME,
       url: SITE_URL,
       logo: SITE_LOGO,
       image: SITE_LOGO,
       description:
-        'Remote-first website design and digital marketing studio in India. Custom websites, e-commerce, portfolios, UI/UX and SEO.',
+        'Remote-first website design company in India. Custom websites, e-commerce development, landing pages, UI/UX and SEO.',
       email: CONTACT_EMAIL,
       telephone: CONTACT_PHONE_E164,
       areaServed: {
@@ -145,6 +178,19 @@ export function SeoHead({ pageId }: SeoHeadProps) {
         opens: '09:00',
         closes: '21:00',
       },
+      hasOfferCatalog: {
+        '@type': 'OfferCatalog',
+        name: 'Website Design Packages',
+        itemListElement: pricingPackages.map((pkg, i) => ({
+          '@type': 'Offer',
+          position: i + 1,
+          name: pkg.name,
+          description: pkg.tagline,
+          price: String(pkg.priceAnnual),
+          priceCurrency: 'INR',
+          url: absoluteUrl('/pricing'),
+        })),
+      },
     });
 
     upsertJsonLd('schema-website', {
@@ -175,6 +221,18 @@ export function SeoHead({ pageId }: SeoHeadProps) {
       inLanguage: 'en-IN',
     });
 
+    const crumbs = breadcrumbItems(pageId as PageId);
+    upsertJsonLd('schema-breadcrumb', {
+      '@context': 'https://schema.org',
+      '@type': 'BreadcrumbList',
+      itemListElement: crumbs.map((c, i) => ({
+        '@type': 'ListItem',
+        position: i + 1,
+        name: c.name,
+        item: absoluteUrl(c.path),
+      })),
+    });
+
     if (GA_MEASUREMENT_ID) {
       ensureGa(GA_MEASUREMENT_ID);
       const w = window as Window & { gtag?: (...args: unknown[]) => void };
@@ -185,7 +243,10 @@ export function SeoHead({ pageId }: SeoHeadProps) {
       });
     }
 
-    // Help screen readers / a11y announce page changes
+    if (META_PIXEL_ID) {
+      ensureMetaPixel(META_PIXEL_ID);
+    }
+
     const live = document.getElementById('seo-route-announce');
     if (live) live.textContent = `${seo.title}. ${CONTACT_PHONE_DISPLAY}`;
   }, [pageId]);

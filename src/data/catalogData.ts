@@ -11,7 +11,7 @@ const templates: TemplateItem[] = [
     screenshotUrl: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80',
     description: 'Ultra-sleek corporate website for investment firms, hedge funds, and financial advisors.',
     features: ['Interactive ROI Calculator', 'Client Portal Integration', 'Financial News Feed', 'Compliance Badges', 'Multi-Currency Display'],
-    startingPrice: 58900, rating: 4.9, reviewsCount: 38, popular: true, featured: true,
+    startingPrice: 39700, rating: 4.9, reviewsCount: 38, popular: true, featured: true,
     colorScheme: ['#0f172a', '#2563eb', '#38bdf8']
   },
   {
@@ -23,7 +23,7 @@ const templates: TemplateItem[] = [
     screenshotUrl: 'https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=80',
     description: 'Authoritative law firm template built for high-conversion consultation requests.',
     features: ['Case Evaluation Form', 'Attorney Directory', 'Practice Area Breakdown', 'Success Stories', 'WhatsApp Booking'],
-    startingPrice: 53000, rating: 4.8, reviewsCount: 29,
+    startingPrice: 35900, rating: 4.8, reviewsCount: 29,
     colorScheme: ['#1e1b4b', '#4338ca', '#818cf8']
   },
   {
@@ -35,7 +35,7 @@ const templates: TemplateItem[] = [
     screenshotUrl: 'https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=1200&q=80',
     description: 'High-end property showcase with filterable listings, virtual tours, and agent chat.',
     features: ['Property Search & Filters', '3D Virtual Tour Viewer', 'Mortgage Estimator', 'Schedule Site Visit', 'Neighborhood Map'],
-    startingPrice: 70700, rating: 5.0, reviewsCount: 42, popular: true, featured: true,
+    startingPrice: 47600, rating: 5.0, reviewsCount: 42, popular: true, featured: true,
     colorScheme: ['#042f2e', '#0d9488', '#2dd4bf']
   },
   {
@@ -47,7 +47,7 @@ const templates: TemplateItem[] = [
     screenshotUrl: 'https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1200&q=80',
     description: 'Modern strategy agency layout focused on case studies, lead magnets, and testimonials.',
     features: ['ROI Estimator', 'Whitepaper Lead Capture', 'Schedule Consultation', 'Benchmark Matrix', 'Video Case Studies'],
-    startingPrice: 47100, rating: 4.7, reviewsCount: 24,
+    startingPrice: 31800, rating: 4.7, reviewsCount: 24,
     colorScheme: ['#311b92', '#673ab7', '#9c27b0']
   },
   {
@@ -59,7 +59,7 @@ const templates: TemplateItem[] = [
     screenshotUrl: 'https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1200&q=80',
     description: 'Bold industrial layout showcasing projects, safety credentials, and bid request forms.',
     features: ['Project Gallery Grid', 'Safety Certifications', 'Bid Request Form', 'Equipment Fleet', 'WhatsApp Site Inquiry'],
-    startingPrice: 50600, rating: 4.6, reviewsCount: 18,
+    startingPrice: 34100, rating: 4.6, reviewsCount: 18,
     colorScheme: ['#1c1917', '#ea580c', '#fdba74']
   },
   {
@@ -71,7 +71,7 @@ const templates: TemplateItem[] = [
     screenshotUrl: 'https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=1200&q=80',
     description: 'Trust-focused insurance site with quote calculators and policy comparison tools.',
     features: ['Instant Quote Calculator', 'Policy Comparison Table', 'Claims Portal Link', 'Agent Locator', 'FAQ Knowledge Base'],
-    startingPrice: 56500, rating: 4.8, reviewsCount: 26,
+    startingPrice: 38200, rating: 4.8, reviewsCount: 26,
     colorScheme: ['#0c4a6e', '#0284c7', '#7dd3fc']
   },
   {
@@ -83,7 +83,7 @@ const templates: TemplateItem[] = [
     screenshotUrl: 'https://images.unsplash.com/photo-1557804506-669a67965ba0?auto=format&fit=crop&w=1200&q=80',
     description: 'Vibrant agency website with case study carousels and lead-gen funnels.',
     features: ['Case Study Carousel', 'Service Packages', 'Client Logo Wall', 'Free Audit CTA', 'Blog Integration'],
-    startingPrice: 44700, rating: 4.9, reviewsCount: 33, popular: true,
+    startingPrice: 30100, rating: 4.9, reviewsCount: 33, popular: true,
     colorScheme: ['#4c1d95', '#7c3aed', '#c4b5fd']
   },
   {
@@ -95,7 +95,7 @@ const templates: TemplateItem[] = [
     screenshotUrl: 'https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1200&q=80',
     description: 'Clean logistics portal with shipment tracking UI and warehouse service pages.',
     features: ['Shipment Tracking UI', 'Route Coverage Map', 'Freight Quote Form', 'Fleet Showcase', 'Partner Portal'],
-    startingPrice: 61200, rating: 4.7, reviewsCount: 21,
+    startingPrice: 41300, rating: 4.7, reviewsCount: 21,
     colorScheme: ['#0f172a', '#0369a1', '#38bdf8']
   },
   {
@@ -107,7 +107,7 @@ const templates: TemplateItem[] = [
     screenshotUrl: 'https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=1200&q=80',
     description: 'Professional recruitment agency site with job boards and candidate funnels.',
     features: ['Job Board Listing', 'Candidate Apply Form', 'Employer Dashboard Teaser', 'Talent Pipeline Stats', 'Interview Booking'],
-    startingPrice: 48300, rating: 4.6, reviewsCount: 17,
+    startingPrice: 32600, rating: 4.6, reviewsCount: 17,
     colorScheme: ['#1e3a8a', '#3b82f6', '#93c5fd']
   },
   {
@@ -119,7 +119,7 @@ const templates: TemplateItem[] = [
     screenshotUrl: 'https://images.unsplash.com/photo-1554224154-26032ffc0d07?auto=format&fit=crop&w=1200&q=80',
     description: 'Polished accounting firm template with tax calendar and client onboarding forms.',
     features: ['Tax Deadline Calendar', 'Client Onboarding Form', 'Service Pricing Grid', 'Resource Downloads', 'Secure Document Drop'],
-    startingPrice: 45900, rating: 4.8, reviewsCount: 22,
+    startingPrice: 31100, rating: 4.8, reviewsCount: 22,
     colorScheme: ['#14532d', '#16a34a', '#86efac']
   },
   {
@@ -131,7 +131,7 @@ const templates: TemplateItem[] = [
     screenshotUrl: 'https://images.unsplash.com/photo-1545173168-9f1947eebb7f?auto=format&fit=crop&w=1200&q=80',
     description: 'Clean, conversion-focused laundry and dry-cleaning site with pickup booking and service packages.',
     features: ['Pickup & Delivery Booking', 'Service Price List', 'Wash Package Cards', 'Order Tracking Teaser', 'WhatsApp Quick Order'],
-    startingPrice: 38900, rating: 4.8, reviewsCount: 26, popular: true,
+    startingPrice: 26200, rating: 4.8, reviewsCount: 26, popular: true,
     colorScheme: ['#0c4a6e', '#0284c7', '#7dd3fc']
   },
 
@@ -145,7 +145,7 @@ const templates: TemplateItem[] = [
     screenshotUrl: 'https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1200&q=80',
     description: 'Stunning luxury fashion store with lookbooks, cart slider, and size advisor.',
     features: ['Lookbook Grid', 'Variant Swatches', 'Slide-out Cart', 'Instagram Shop', 'Wishlist & Quick View'],
-    startingPrice: 82500, rating: 4.9, reviewsCount: 56, popular: true, featured: true,
+    startingPrice: 55700, rating: 4.9, reviewsCount: 56, popular: true, featured: true,
     colorScheme: ['#18181b', '#d97706', '#fbbf24']
   },
   {
@@ -157,7 +157,7 @@ const templates: TemplateItem[] = [
     screenshotUrl: 'https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=1200&q=80',
     description: 'High-tech store with specs comparison, reviews, and express checkout.',
     features: ['Product Comparison', 'Tech Specs Accordion', 'WhatsApp Checkout', 'Video Reviews', 'Warranty Registration'],
-    startingPrice: 76600, rating: 4.8, reviewsCount: 31,
+    startingPrice: 51700, rating: 4.8, reviewsCount: 31,
     colorScheme: ['#0f172a', '#06b6d4', '#22d3ee']
   },
   {
@@ -169,7 +169,7 @@ const templates: TemplateItem[] = [
     screenshotUrl: 'https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1200&q=80',
     description: 'Minimalist home decor store with room planner and AR preview links.',
     features: ['Room Scene Hotspots', 'Material Selector', 'Delivery Booking', 'Dimensions Calculator', 'WhatsApp Inquiries'],
-    startingPrice: 70700, rating: 4.7, reviewsCount: 22,
+    startingPrice: 47600, rating: 4.7, reviewsCount: 22,
     colorScheme: ['#292524', '#78350f', '#f59e0b']
   },
   {
@@ -181,7 +181,7 @@ const templates: TemplateItem[] = [
     screenshotUrl: 'https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1200&q=80',
     description: 'Fresh grocery e-commerce with category aisles, delivery slots, and subscriptions.',
     features: ['Aisle Category Nav', 'Delivery Slot Picker', 'Subscribe & Save', 'Freshness Badges', 'Express Checkout'],
-    startingPrice: 68300, rating: 4.6, reviewsCount: 19,
+    startingPrice: 46100, rating: 4.6, reviewsCount: 19,
     colorScheme: ['#14532d', '#22c55e', '#bbf7d0']
   },
   {
@@ -193,7 +193,7 @@ const templates: TemplateItem[] = [
     screenshotUrl: 'https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1200&q=80',
     description: 'Organic beauty store with shade pickers and subscription bundles.',
     features: ['Skin Type Quiz', 'Shade Match Selector', 'Subscribe Builder', 'Ingredient Grid', 'Before & After Gallery'],
-    startingPrice: 64800, rating: 4.9, reviewsCount: 47, featured: true,
+    startingPrice: 43800, rating: 4.9, reviewsCount: 47, featured: true,
     colorScheme: ['#881337', '#e11d48', '#fda4af']
   },
   {
@@ -205,7 +205,7 @@ const templates: TemplateItem[] = [
     screenshotUrl: 'https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1200&q=80',
     description: 'Restaurant e-commerce for takeaway, catering packages, and gift cards.',
     features: ['Digital Menu Cart', 'Catering Packages', 'Gift Card Store', 'Order Tracking', 'Loyalty Points'],
-    startingPrice: 62400, rating: 4.7, reviewsCount: 28,
+    startingPrice: 42000, rating: 4.7, reviewsCount: 28,
     colorScheme: ['#7c2d12', '#ea580c', '#fdba74']
   },
   {
@@ -217,7 +217,7 @@ const templates: TemplateItem[] = [
     screenshotUrl: 'https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1200&q=80',
     description: 'Athletic apparel store with size fit finder and workout look collections.',
     features: ['Fit Finder Tool', 'Collection Lookbooks', 'Size Charts', 'Member Discounts', 'Express Shipping'],
-    startingPrice: 67100, rating: 4.8, reviewsCount: 34,
+    startingPrice: 45300, rating: 4.8, reviewsCount: 34,
     colorScheme: ['#111827', '#ef4444', '#fca5a5']
   },
   {
@@ -229,7 +229,7 @@ const templates: TemplateItem[] = [
     screenshotUrl: 'https://images.unsplash.com/photo-1513885535751-8b9238bd345a?auto=format&fit=crop&w=1200&q=80',
     description: 'Gift boutique with custom bundling, occasion filters, and same-day delivery.',
     features: ['Occasion Filters', 'Custom Bundle Builder', 'Same-Day Delivery', 'Gift Message Cards', 'Wishlist Sharing'],
-    startingPrice: 58900, rating: 4.7, reviewsCount: 25,
+    startingPrice: 39700, rating: 4.7, reviewsCount: 25,
     colorScheme: ['#831843', '#db2777', '#f9a8d4']
   },
 
@@ -243,7 +243,7 @@ const templates: TemplateItem[] = [
     screenshotUrl: 'https://images.unsplash.com/photo-1452587925148-ce544e77e70d?auto=format&fit=crop&w=1200&q=80',
     description: 'Immersive visual portfolio for photographers and creative directors.',
     features: ['Masonry Lightbox', 'EXIF Story Cards', 'Online Booking', 'Client Proofing', 'Prints Storefront'],
-    startingPrice: 41200, rating: 4.9, reviewsCount: 41, featured: true,
+    startingPrice: 27800, rating: 4.9, reviewsCount: 41, featured: true,
     colorScheme: ['#09090b', '#27272a', '#a1a1aa']
   },
   {
@@ -255,7 +255,7 @@ const templates: TemplateItem[] = [
     screenshotUrl: 'https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1200&q=80',
     description: 'Terminal-themed portfolio for software engineers and freelancers.',
     features: ['GitHub Metrics', 'Live Code Demos', 'Resume PDF', 'Stack Badges', 'Hire WhatsApp CTA'],
-    startingPrice: 35300, rating: 4.8, reviewsCount: 35, popular: true,
+    startingPrice: 23900, rating: 4.8, reviewsCount: 35, popular: true,
     colorScheme: ['#022c22', '#059669', '#34d399']
   },
   {
@@ -267,7 +267,7 @@ const templates: TemplateItem[] = [
     screenshotUrl: 'https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&w=1200&q=80',
     description: 'Case-study focused design portfolio with Figma embeds and prototypes.',
     features: ['Case Study Layout', 'Process Timeline', 'Figma Embeds', 'Testimonials', 'Schedule Call CTA'],
-    startingPrice: 38800, rating: 5.0, reviewsCount: 28,
+    startingPrice: 26200, rating: 5.0, reviewsCount: 28,
     colorScheme: ['#3b0764', '#9333ea', '#c084fc']
   },
   {
@@ -279,7 +279,7 @@ const templates: TemplateItem[] = [
     screenshotUrl: 'https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=1200&q=80',
     description: 'Elegant architecture portfolio with project blueprints and awards.',
     features: ['Project Blueprint Grid', 'Awards Timeline', 'Studio Team', 'Consultation Form', 'Press Mentions'],
-    startingPrice: 44700, rating: 4.9, reviewsCount: 20,
+    startingPrice: 30100, rating: 4.9, reviewsCount: 20,
     colorScheme: ['#1c1917', '#a8a29e', '#fafaf9']
   },
   {
@@ -291,7 +291,7 @@ const templates: TemplateItem[] = [
     screenshotUrl: 'https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=1200&q=80',
     description: 'All-in-one freelancer site with services, rates, and booking calendar.',
     features: ['Services & Rates', 'Booking Calendar', 'Client Logos', 'Blog Snippets', 'Direct Hire CTA'],
-    startingPrice: 32900, rating: 4.7, reviewsCount: 39, popular: true,
+    startingPrice: 22200, rating: 4.7, reviewsCount: 39, popular: true,
     colorScheme: ['#1e3a8a', '#2563eb', '#93c5fd']
   },
   {
@@ -303,7 +303,7 @@ const templates: TemplateItem[] = [
     screenshotUrl: 'https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=1200&q=80',
     description: 'Cinematic video portfolio with embedded reels and package pricing.',
     features: ['Video Reel Grid', 'Package Pricing', 'Client Testimonials', 'Shoot Booking', 'Behind-the-Scenes'],
-    startingPrice: 42400, rating: 4.8, reviewsCount: 16,
+    startingPrice: 28500, rating: 4.8, reviewsCount: 16,
     colorScheme: ['#0f172a', '#f43f5e', '#fda4af']
   },
 
@@ -317,7 +317,7 @@ const templates: TemplateItem[] = [
     screenshotUrl: 'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80',
     description: 'Luxurious dining layout with digital menu, reservations, and chef specials.',
     features: ['Digital Menu Filters', 'Table Reservation', 'Chef Video Gallery', 'WhatsApp Order', 'Reviews Feed'],
-    startingPrice: 47100, rating: 4.9, reviewsCount: 33, featured: true,
+    startingPrice: 31800, rating: 4.9, reviewsCount: 33, featured: true,
     colorScheme: ['#451a03', '#b45309', '#f59e0b']
   },
   {
@@ -329,7 +329,7 @@ const templates: TemplateItem[] = [
     screenshotUrl: 'https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1200&q=80',
     description: 'Vibrant ramen cafe site with QR menu sync and takeaway ordering.',
     features: ['QR Menu Sync', 'Takeaway Ordering', 'Instagram Gallery', 'Hours & Map', 'Events Calendar'],
-    startingPrice: 41200, rating: 4.8, reviewsCount: 19,
+    startingPrice: 27800, rating: 4.8, reviewsCount: 19,
     colorScheme: ['#7f1d1d', '#dc2626', '#fca5a5']
   },
   {
@@ -341,7 +341,7 @@ const templates: TemplateItem[] = [
     screenshotUrl: 'https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1200&q=80',
     description: 'Warm cafe website with seasonal menus and catering inquiry forms.',
     features: ['Seasonal Menu', 'Catering Inquiry', 'Loyalty Signup', 'Location Finder', 'Photo Gallery'],
-    startingPrice: 38800, rating: 4.7, reviewsCount: 27,
+    startingPrice: 26200, rating: 4.7, reviewsCount: 27,
     colorScheme: ['#365314', '#65a30d', '#bef264']
   },
   {
@@ -353,7 +353,7 @@ const templates: TemplateItem[] = [
     screenshotUrl: 'https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1200&q=80',
     description: 'Dark elegant steakhouse site with wine list and private dining booking.',
     features: ['Wine List PDF', 'Private Dining Form', 'Chef Specials', 'Gift Cards', 'VIP Membership'],
-    startingPrice: 50600, rating: 4.9, reviewsCount: 14,
+    startingPrice: 34100, rating: 4.9, reviewsCount: 14,
     colorScheme: ['#1c1917', '#b91c1c', '#fca5a5']
   },
 
@@ -367,7 +367,7 @@ const templates: TemplateItem[] = [
     screenshotUrl: 'https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1200&q=80',
     description: 'Trustworthy medical template with appointments, doctors, and patient portal.',
     features: ['Doctor Directory', 'Appointment Booking', 'Patient Reviews', 'Services List', 'Emergency WhatsApp'],
-    startingPrice: 58900, rating: 4.9, reviewsCount: 52, popular: true, featured: true,
+    startingPrice: 39700, rating: 4.9, reviewsCount: 52, popular: true, featured: true,
     colorScheme: ['#0f766e', '#0d9488', '#5eead4']
   },
   {
@@ -379,7 +379,7 @@ const templates: TemplateItem[] = [
     screenshotUrl: 'https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=1200&q=80',
     description: 'Modern dental practice with smile transformations and painless treatment focus.',
     features: ['Smile Slider', 'Insurance Checker', 'Booking Wizard', 'Video Testimonials', 'Virtual Consult'],
-    startingPrice: 53000, rating: 5.0, reviewsCount: 37,
+    startingPrice: 35900, rating: 5.0, reviewsCount: 37,
     colorScheme: ['#0369a1', '#0284c7', '#7dd3fc']
   },
   {
@@ -391,7 +391,7 @@ const templates: TemplateItem[] = [
     screenshotUrl: 'https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1200&q=80',
     description: 'Full hospital website with departments, emergency info, and health packages.',
     features: ['Department Directory', 'Emergency Info', 'Health Packages', 'Visitor Guide', 'Find a Doctor'],
-    startingPrice: 82500, rating: 4.8, reviewsCount: 29,
+    startingPrice: 55700, rating: 4.8, reviewsCount: 29,
     colorScheme: ['#1e3a8a', '#2563eb', '#93c5fd']
   },
   {
@@ -403,7 +403,7 @@ const templates: TemplateItem[] = [
     screenshotUrl: 'https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=1200&q=80',
     description: 'Diagnostic lab site with test catalog, home collection, and report downloads.',
     features: ['Test Catalog', 'Home Collection Booking', 'Report Download', 'Package Deals', 'WhatsApp Support'],
-    startingPrice: 50600, rating: 4.7, reviewsCount: 23,
+    startingPrice: 34100, rating: 4.7, reviewsCount: 23,
     colorScheme: ['#164e63', '#0891b2', '#67e8f9']
   },
   {
@@ -415,7 +415,7 @@ const templates: TemplateItem[] = [
     screenshotUrl: 'https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=1200&q=80',
     description: 'Calm mental wellness clinic site with therapist bios and session booking.',
     features: ['Therapist Bios', 'Session Booking', 'Resource Library', 'Insurance Info', 'Confidential Contact'],
-    startingPrice: 47100, rating: 4.9, reviewsCount: 31,
+    startingPrice: 31800, rating: 4.9, reviewsCount: 31,
     colorScheme: ['#312e81', '#6366f1', '#c7d2fe']
   },
 
@@ -429,7 +429,7 @@ const templates: TemplateItem[] = [
     screenshotUrl: 'https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=1200&q=80',
     description: 'Comprehensive school site with admissions, curriculum, and campus tour.',
     features: ['Online Admissions', 'Curriculum Matrix', 'Faculty Profiles', 'Events Calendar', 'Virtual Campus Map'],
-    startingPrice: 70700, rating: 4.8, reviewsCount: 31,
+    startingPrice: 47600, rating: 4.8, reviewsCount: 31,
     colorScheme: ['#1e3a8a', '#2563eb', '#60a5fa']
   },
   {
@@ -441,7 +441,7 @@ const templates: TemplateItem[] = [
     screenshotUrl: 'https://images.unsplash.com/photo-1501504905252-473c47e087f8?auto=format&fit=crop&w=1200&q=80',
     description: 'High-converting academy with course catalog and LMS integration hooks.',
     features: ['Course Catalog', 'Syllabus Lead Magnet', 'Demo Request', 'Placement Metrics', 'WhatsApp Admissions'],
-    startingPrice: 58900, rating: 4.9, reviewsCount: 44, popular: true,
+    startingPrice: 39700, rating: 4.9, reviewsCount: 44, popular: true,
     colorScheme: ['#4c1d95', '#7c3aed', '#a78bfa']
   },
   {
@@ -453,7 +453,7 @@ const templates: TemplateItem[] = [
     screenshotUrl: 'https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=1200&q=80',
     description: 'College portal with programs, campus life, and alumni network pages.',
     features: ['Program Finder', 'Campus Life Gallery', 'Alumni Network', 'Scholarship Info', 'Apply Online'],
-    startingPrice: 76600, rating: 4.7, reviewsCount: 18,
+    startingPrice: 51700, rating: 4.7, reviewsCount: 18,
     colorScheme: ['#7f1d1d', '#dc2626', '#fca5a5']
   },
   {
@@ -465,7 +465,7 @@ const templates: TemplateItem[] = [
     screenshotUrl: 'https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1200&q=80',
     description: 'Coaching institute site with batch schedules, results, and fee structures.',
     features: ['Batch Schedules', 'Result Highlights', 'Fee Structure', 'Demo Class CTA', 'Parent Portal Teaser'],
-    startingPrice: 44700, rating: 4.8, reviewsCount: 52, featured: true,
+    startingPrice: 30100, rating: 4.8, reviewsCount: 52, featured: true,
     colorScheme: ['#0f766e', '#14b8a6', '#99f6e4']
   },
   {
@@ -477,7 +477,7 @@ const templates: TemplateItem[] = [
     screenshotUrl: 'https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80',
     description: 'Skills training institute with certification paths and employer partners.',
     features: ['Certification Paths', 'Employer Partners', 'Live Class Calendar', 'Student Dashboard Teaser', 'Enroll CTA'],
-    startingPrice: 54200, rating: 4.6, reviewsCount: 27,
+    startingPrice: 36600, rating: 4.6, reviewsCount: 27,
     colorScheme: ['#1e40af', '#3b82f6', '#bfdbfe']
   },
 
@@ -491,7 +491,7 @@ const templates: TemplateItem[] = [
     screenshotUrl: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80',
     description: 'High-converting SaaS landing page with pricing toggle and trial signup.',
     features: ['Feature Blocks', 'Pricing Toggle', 'Demo Modal', 'Logo Slider', 'Sticky CTA'],
-    startingPrice: 35300, rating: 5.0, reviewsCount: 63, popular: true, featured: true,
+    startingPrice: 23900, rating: 5.0, reviewsCount: 63, popular: true, featured: true,
     colorScheme: ['#312e81', '#4f46e5', '#818cf8']
   },
   {
@@ -503,7 +503,7 @@ const templates: TemplateItem[] = [
     screenshotUrl: 'https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=1200&q=80',
     description: 'Mobile app showcase with device mockups and store download badges.',
     features: ['Screens Carousel', 'Store Badges', 'Micro-animations', 'Review Grid', 'Beta Waitlist'],
-    startingPrice: 29400, rating: 4.8, reviewsCount: 27,
+    startingPrice: 19900, rating: 4.8, reviewsCount: 27,
     colorScheme: ['#030712', '#9333ea', '#38bdf8']
   },
   {
@@ -515,7 +515,7 @@ const templates: TemplateItem[] = [
     screenshotUrl: 'https://images.unsplash.com/photo-1559136555-9303baea8ebd?auto=format&fit=crop&w=1200&q=80',
     description: 'Startup landing page with problem-solution narrative and waitlist form.',
     features: ['Problem-Solution Story', 'Founder Intro', 'Waitlist Form', 'Press Mentions', 'Investor Deck CTA'],
-    startingPrice: 32900, rating: 4.9, reviewsCount: 41,
+    startingPrice: 22200, rating: 4.9, reviewsCount: 41,
     colorScheme: ['#0f172a', '#0ea5e9', '#7dd3fc']
   },
   {
@@ -527,7 +527,7 @@ const templates: TemplateItem[] = [
     screenshotUrl: 'https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=1200&q=80',
     description: 'Product launch page with countdown, pre-order, and feature highlights.',
     features: ['Launch Countdown', 'Pre-order Form', 'Feature Highlights', 'Unboxing Video', 'Early Bird Pricing'],
-    startingPrice: 31700, rating: 4.7, reviewsCount: 22,
+    startingPrice: 21400, rating: 4.7, reviewsCount: 22,
     colorScheme: ['#18181b', '#f59e0b', '#fde68a']
   },
   {
@@ -539,7 +539,7 @@ const templates: TemplateItem[] = [
     screenshotUrl: 'https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=1200&q=80',
     description: 'Event landing page with speaker grid, agenda, and ticket checkout.',
     features: ['Speaker Grid', 'Agenda Timeline', 'Ticket Checkout', 'Venue Map', 'Sponsor Logos'],
-    startingPrice: 37600, rating: 4.8, reviewsCount: 35,
+    startingPrice: 25500, rating: 4.8, reviewsCount: 35,
     colorScheme: ['#4c1d95', '#a855f7', '#e9d5ff']
   },
   {
@@ -551,7 +551,7 @@ const templates: TemplateItem[] = [
     screenshotUrl: 'https://images.unsplash.com/photo-1591115765373-5207764f72e7?auto=format&fit=crop&w=1200&q=80',
     description: 'Webinar registration funnel with countdown and speaker authority blocks.',
     features: ['Registration Form', 'Countdown Timer', 'Speaker Bio', 'Bonus Stack', 'Replay Teaser'],
-    startingPrice: 27000, rating: 4.6, reviewsCount: 48, popular: true,
+    startingPrice: 18300, rating: 4.6, reviewsCount: 48, popular: true,
     colorScheme: ['#0c4a6e', '#0ea5e9', '#bae6fd']
   },
 ];

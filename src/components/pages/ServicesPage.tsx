@@ -38,7 +38,7 @@ export const ServicesPage: React.FC<ServicesPageProps> = ({ onOpenQuoteWizard })
           Agency Core Services
         </span>
         <h1 className="text-3xl sm:text-5xl font-extrabold text-slate-900 dark:text-white font-sans tracking-tight">
-          Website Design Services in India
+          E-Commerce Website Developer & Custom Web Design Services in India
         </h1>
         <p className="text-slate-600 dark:text-slate-400 text-sm max-w-xl mx-auto">
           Custom websites, e-commerce, UI/UX, SEO setup & branding — available now. Digital Marketing (PPC & Ads) is launching soon.

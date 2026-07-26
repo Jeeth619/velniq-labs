@@ -1,7 +1,7 @@
 User-agent: *
 Allow: /
 
-# Disallow query-only clutter if any appear later
+Disallow: /admin
 Disallow: /api/
 
-Sitemap: https://velniqlabs.com/sitemap.xml
+Sitemap: https://velniq-labs.vercel.app/sitemap.xml

@@ -11,7 +11,7 @@ export const AboutPage: React.FC = () => {
           Our Agency Story
         </span>
         <h1 className="text-3xl sm:text-5xl font-extrabold text-slate-900 dark:text-white font-sans tracking-tight">
-          About Velniq Labs — Website Design Studio
+          About Velniq Labs — Remote Website Design Agency in India
         </h1>
         <p className="text-slate-600 dark:text-slate-400 text-sm max-w-xl mx-auto">
           Founded with a mission to deliver enterprise-grade web design and digital marketing at accessible pricing.

@@ -66,9 +66,20 @@
   @apply bg-brand-500;
 }
 
-/* Page transition — disabled for instant tab switches */
+/* Page transition */
 .page-enter {
-  animation: none;
+  animation: pageFadeIn 0.35s ease-out;
+}
+
+@keyframes pageFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 /* Loader spinner */

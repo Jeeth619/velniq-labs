@@ -61,7 +61,7 @@ export const DesignCatalog: React.FC<DesignCatalogProps> = ({ onOpenPreview, onC
           Website Design Catalog
         </span>
         <h1 className="text-3xl sm:text-5xl font-extrabold text-slate-900 dark:text-white font-sans tracking-tight">
-          Premium Website Design Templates
+          Custom Website Design Templates in India
         </h1>
         <p className="text-slate-600 dark:text-slate-400 text-sm max-w-xl mx-auto">
           Explore production-ready website concepts tailored for every industry. Every template is 100% customizable — need something special? Contact sales for a final quotation.
@@ -136,11 +136,13 @@ export const DesignCatalog: React.FC<DesignCatalogProps> = ({ onOpenPreview, onC
               className="glass-card rounded-3xl overflow-hidden flex flex-col group hover:shadow-xl hover:-translate-y-0.5 transition-transform duration-200 border border-slate-200/60 dark:border-slate-800 h-full"
             >
               {/* Visual Thumbnail Frame */}
-              <div className="relative h-56 overflow-hidden bg-slate-800">
+              <div className="relative aspect-[16/10] overflow-hidden bg-slate-200 dark:bg-slate-800">
                 <LazyImage
                   src={item.previewUrl}
-                  alt={item.name}
+                  alt={`${item.name} — ${item.category} website design preview`}
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  width={800}
+                  height={500}
                 />
                 
                 {/* Category Pill */}

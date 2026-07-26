@@ -4,9 +4,9 @@ export const pricingPackages: PricingPackage[] = [
   {
     id: 'starter',
     name: 'Starter Package',
-    tagline: 'Perfect for small businesses, startups & portfolio websites.',
-    priceMonthly: 2499,
-    priceAnnual: 24999,
+    tagline: 'Great value websites for small businesses, startups & portfolios.',
+    priceMonthly: 1749,
+    priceAnnual: 17499,
     features: [
       { text: 'Custom 1-5 Page Responsive Website', included: true },
       { text: 'Mobile & Tablet Optimization', included: true },
@@ -19,14 +19,14 @@ export const pricingPackages: PricingPackage[] = [
       { text: '24/7 Dedicated Priority Support', included: false }
     ],
     ctaText: 'Get Starter Package',
-    whatsappMessage: "Hello! I'm interested in the Starter Package (₹24,999/yr after discount). Please share the final quotation."
+    whatsappMessage: "Hello! I'm interested in the Starter Package (₹17,499/yr after discount). Please share the final quotation."
   },
   {
     id: 'professional',
     name: 'Professional Package',
-    tagline: 'Ideal for growing companies, service agencies & e-commerce brands.',
-    priceMonthly: 4999,
-    priceAnnual: 49999,
+    tagline: 'Best value for growing companies, agencies & e-commerce brands.',
+    priceMonthly: 3399,
+    priceAnnual: 33999,
     popular: true,
     features: [
       { text: 'Custom Up to 12 Page Website', included: true },
@@ -40,14 +40,14 @@ export const pricingPackages: PricingPackage[] = [
       { text: 'Dedicated Account Manager', included: true }
     ],
     ctaText: 'Get Professional Package',
-    whatsappMessage: "Hello! I'm interested in the Professional Package (₹49,999/yr after discount). Please share the final quotation."
+    whatsappMessage: "Hello! I'm interested in the Professional Package (₹33,999/yr after discount). Please share the final quotation."
   },
   {
     id: 'premium',
     name: 'Enterprise Premium',
-    tagline: 'Tailored enterprise platforms with custom web apps & digital marketing.',
-    priceMonthly: 8999,
-    priceAnnual: 89999,
+    tagline: 'Full custom platforms with web apps & growth support at a fair price.',
+    priceMonthly: 6249,
+    priceAnnual: 62499,
     features: [
       { text: 'Unlimited Custom Pages & Subdomains', included: true },
       { text: 'Tailor-Made Bespoke Design System', included: true },
@@ -60,7 +60,7 @@ export const pricingPackages: PricingPackage[] = [
       { text: 'Lifetime Maintenance & Cloud Backups', included: true }
     ],
     ctaText: 'Get Enterprise Plan',
-    whatsappMessage: "Hello! I'm interested in the Enterprise Premium Package (₹89,999/yr after discount). Please share the final quotation."
+    whatsappMessage: "Hello! I'm interested in the Enterprise Premium Package (₹62,499/yr after discount). Please share the final quotation."
   }
 ];
 

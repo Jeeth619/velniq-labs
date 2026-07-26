@@ -15,7 +15,7 @@ export const servicesData: ServiceItem[] = [
       'Fast Load Speeds (95+ Lighthouse Score)'
     ],
     technologies: ['React', 'TypeScript', 'Tailwind CSS', 'Framer Motion', 'Figma'],
-    startingPrice: 47900,
+    startingPrice: 31499,
     badge: 'Most Popular'
   },
   {
@@ -32,7 +32,7 @@ export const servicesData: ServiceItem[] = [
       'Mobile Shopping Optimization'
     ],
     technologies: ['Shopify', 'Next.js', 'WooCommerce', 'Stripe', 'Tailwind CSS'],
-    startingPrice: 69900,
+    startingPrice: 47499,
     badge: 'High Conversion'
   },
   {
@@ -49,7 +49,7 @@ export const servicesData: ServiceItem[] = [
       'Conversion Rate Optimization (CRO)'
     ],
     technologies: ['Vite', 'React', 'Tailwind CSS', 'PageSpeed Insights'],
-    startingPrice: 34900
+    startingPrice: 22499
   },
   {
     id: 'ui-ux-design',
@@ -65,7 +65,7 @@ export const servicesData: ServiceItem[] = [
       'Developer-Ready Handout Tokens'
     ],
     technologies: ['Figma', 'Adobe XD', 'Protopie', 'Storybook'],
-    startingPrice: 39900
+    startingPrice: 26499
   },
   {
     id: 'seo-optimization',
@@ -81,7 +81,7 @@ export const servicesData: ServiceItem[] = [
       'Monthly Ranking & Analytics Reports'
     ],
     technologies: ['Google Search Console', 'Ahrefs', 'SEMrush', 'Schema.org'],
-    startingPrice: 29900,
+    startingPrice: 18999,
     badge: 'Traffic Booster'
   },
   {
@@ -98,7 +98,7 @@ export const servicesData: ServiceItem[] = [
       'Dedicated Campaign Manager'
     ],
     technologies: ['Google Ads', 'Meta Business Suite', 'Google Analytics 4'],
-    startingPrice: 47900,
+    startingPrice: 31499,
     badge: 'Launching Soon',
     comingSoon: true
   },
@@ -116,7 +116,7 @@ export const servicesData: ServiceItem[] = [
       'Social Media Assets & Kit'
     ],
     technologies: ['Adobe Illustrator', 'Photoshop', 'Figma'],
-    startingPrice: 29900
+    startingPrice: 18999
   },
   {
     id: 'logo-design',
@@ -132,7 +132,7 @@ export const servicesData: ServiceItem[] = [
       'Simple Usage Guidelines'
     ],
     technologies: ['Adobe Illustrator', 'Figma', 'SVG Export'],
-    startingPrice: 17900
+    startingPrice: 11499
   },
   {
     id: 'website-hosting',
@@ -148,7 +148,7 @@ export const servicesData: ServiceItem[] = [
       'Email / Domain Setup Assistance'
     ],
     technologies: ['Vercel', 'AWS CloudFront', 'Cloudflare'],
-    startingPrice: 2999,
+    startingPrice: 1999,
     priceSuffix: '/mo'
   },
   {
@@ -165,7 +165,7 @@ export const servicesData: ServiceItem[] = [
       'Priority WhatsApp Tech Support'
     ],
     technologies: ['GitHub', 'Cloudflare', 'Uptime Monitoring'],
-    startingPrice: 5999,
+    startingPrice: 3999,
     priceSuffix: '/mo',
     badge: 'Peace of Mind'
   }

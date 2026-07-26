@@ -72,12 +72,12 @@ export const WhatsAppQuoteWizard: React.FC<WhatsAppQuoteWizardProps> = ({
     { name: 'Responsive Mobile Design', price: 0, required: true },
     { name: 'WhatsApp Contact Button', price: 0, required: true },
     { name: 'SEO Basic Setup', price: 0, required: true },
-    { name: 'Advanced Technical SEO & Schema', price: 11900 },
-    { name: 'E-Commerce Shopping Cart & Checkout', price: 23900 },
-    { name: 'Custom Admin CMS Dashboard', price: 17900 },
-    { name: 'Multi-Language Support', price: 14900 },
-    { name: 'Custom Animations & Micro-Interactions', price: 10900 },
-    { name: 'High-Speed Cloud Hosting & SSL (1 Year)', price: 9900 }
+    { name: 'Advanced Technical SEO & Schema', price: 7999 },
+    { name: 'E-Commerce Shopping Cart & Checkout', price: 15999 },
+    { name: 'Custom Admin CMS Dashboard', price: 11999 },
+    { name: 'Multi-Language Support', price: 9999 },
+    { name: 'Custom Animations & Micro-Interactions', price: 7199 },
+    { name: 'High-Speed Cloud Hosting & SSL (1 Year)', price: 6449 }
   ];
 
   const toggleFeature = (name: string, required?: boolean) => {

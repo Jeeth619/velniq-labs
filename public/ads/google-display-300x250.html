@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Velniq Labs — Google Display 300×250</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      background: #0f172a;
+      font-family: "Segoe UI", system-ui, sans-serif;
+    }
+    .ad {
+      width: 300px;
+      height: 250px;
+      background: linear-gradient(145deg, #071526, #0b1f3a 50%, #0891b2);
+      color: #fff;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+      overflow: hidden;
+    }
+    .row { display: flex; align-items: center; gap: 8px; }
+    .row img { width: 28px; height: 28px; border-radius: 6px; background: #fff; object-fit: cover; }
+    .row strong { font-size: 13px; font-weight: 800; }
+    .badge {
+      background: #fbbf24;
+      color: #071526;
+      font-size: 10px;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 4px 8px;
+      border-radius: 999px;
+      width: fit-content;
+    }
+    h1 { font-size: 22px; line-height: 1.15; font-weight: 900; }
+    h1 em { font-style: normal; color: #67e8f9; }
+    .cta {
+      background: #10b981;
+      color: #fff;
+      font-size: 12px;
+      font-weight: 800;
+      text-align: center;
+      padding: 10px 12px;
+      border-radius: 999px;
+    }
+  </style>
+</head>
+<body>
+  <div class="ad">
+    <div class="row">
+      <img src="/velniq-labs-logo.png" alt="Velniq Labs" />
+      <strong>Velniq Labs</strong>
+    </div>
+    <div class="badge">20% OFF Launch Offer</div>
+    <h1>Website design that <em>converts</em></h1>
+    <div class="cta">Get Free Quote on WhatsApp</div>
+  </div>
+</body>
+</html>

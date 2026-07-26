@@ -12,6 +12,7 @@ interface FooterProps {
 export const Footer: React.FC<FooterProps> = ({ setActiveTab, onOpenQuoteWizard, onOpenLegal }) => {
   const handleNav = (tab: string) => {
     setActiveTab(tab);
+    window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
   return (
@@ -82,13 +83,13 @@ export const Footer: React.FC<FooterProps> = ({ setActiveTab, onOpenQuoteWizard,
           <div>
             <h4 className="text-white font-bold text-sm uppercase tracking-wider mb-4">Navigation</h4>
             <ul className="space-y-2.5 text-sm">
-              {['home', 'catalog', 'services', 'portfolio', 'pricing', 'about', 'contact'].map((tab) => (
+              {['home', 'catalog', 'services', 'portfolio', 'pricing', 'founders', 'careers', 'about', 'contact'].map((tab) => (
                 <li key={tab}>
                   <button 
                     onClick={() => handleNav(tab)}
                     className="hover:text-brand-400 transition-colors capitalize text-slate-400"
                   >
-                    {tab === 'catalog' ? 'Design Catalog' : tab}
+                    {tab === 'catalog' ? 'Design Catalog' : tab === 'founders' ? 'Founders Program' : tab === 'careers' ? 'Careers' : tab}
                   </button>
                 </li>
               ))}
@@ -136,6 +137,7 @@ export const Footer: React.FC<FooterProps> = ({ setActiveTab, onOpenQuoteWizard,
           <div className="flex items-center gap-6">
             <button type="button" onClick={() => onOpenLegal?.('privacy')} className="hover:text-slate-300 transition-colors">Privacy Policy</button>
             <button type="button" onClick={() => onOpenLegal?.('terms')} className="hover:text-slate-300 transition-colors">Terms of Service</button>
+            <button type="button" onClick={() => handleNav('admin')} className="hover:text-slate-300 transition-colors opacity-60">Admin</button>
           </div>
         </div>
 
